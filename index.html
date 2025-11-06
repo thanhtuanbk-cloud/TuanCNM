@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!--divinectorweb.com-->
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>How to 3D Pricing Carousel using Materialize CSS</title> 
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link rel="stylesheet" href="style.css">    
+</head>
+<body>   
+    
+  <h2>HOI PHU NU CONG TY XAY DUNG CONG NGHIEP MO</h2>
+	<div class="carousel">
+		<div class="carousel-item">
+			<div class="card">
+				<div class="img-area" style="background-image: url(img/1.jpg);"></div>
+				<div class="container">
+					<h5>Nói không với rác thải nhựa, túi linon</h5>
+					<p><i>Phụ nữ Công ty Xây dựng Công nghiệp mỏ trang bị làn nhựa cho cán bộ, hội viên</i></p>
+					<p>Bài viết trên trang TCT ĐÔng Bắc</p><button class="btn">Home</button>
+				</div>
+			</div>
+		</div>
+		<div class="carousel-item">
+			<div class="card">
+				<div class="img-area" style="background-image: url(img/2.jpg);"></div>
+				<div class="container">
+					<h5>Mô hình “Heo đất tiết kiệm”</h5>
+					<p><i>Hội Phụ nữ Công ty sơ kết 02 năm thực hiện mô hình “Heo đất tiết kiệm” </i></p>
+					<p>Bài viết trên trang TCT ĐÔng Bắc</p><button class="btn">Home</button>
+				</div>
+			</div>
+		</div>
+		<div class="carousel-item">
+			<div class="card">
+				<div class="img-area" style="background-image: url(img/3.jpg);"></div>
+				<div class="container">
+					<h5>Ra mắt câu lạc bộ “Phụ nữ khỏe-tự tin”</h5>
+					<p><i>Tham gia nhiều hoạt động văn hoá, văn nghệ, thể dục, thể thao</i></p>
+					<p>Bài viết trên trang TCT ĐÔng Bắc</p><button class="btn">Home</button>
+				</div>
+			</div>
+		</div>
+	</div>
+    
+    <script
+  src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script> 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script>
+  $(document).ready(function(){
+    $('.carousel').carousel({
+			padding: 200
+	});
+	autoplay();
+	function autoplay() {
+		$('.carousel').carousel('next');
+		setTimeout(autoplay, 4500);
+	}
+  });
+</script>
+</body>
+</html>
